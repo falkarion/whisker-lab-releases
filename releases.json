@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "versionCode": 4,
+      "versionName": "0.5.0",
+      "saveVersion": 4,
+      "test": false,
+      "rollbackOf": 2,
+      "date": "2026-12-18",
+      "apk": "https://github.com/falkarion/whisker-lab-releases/releases/download/v4/WhiskerLab.apk",
+      "sha256": "1d9d98e77483f4ab6d97045be9ca6e24b38661a32280369e5ba9c6f193efb5bd",
+      "size": 87179181,
+      "notes": [
+        {
+          "language": "en",
+          "text": "Test: back to build 2."
+        },
+        {
+          "language": "nl",
+          "text": "Test: terug naar versie 2."
+        }
+      ]
+    },
+    {
       "versionCode": 3,
       "versionName": "0.5.0",
       "saveVersion": 4,
