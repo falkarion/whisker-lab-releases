@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "versionCode": 7,
+      "versionName": "0.6.0",
+      "saveVersion": 4,
+      "test": true,
+      "rollbackOf": 0,
+      "date": "2026-12-18",
+      "apk": "https://github.com/falkarion/whisker-lab-releases/releases/download/v7/WhiskerLab.apk",
+      "sha256": "2973e165b478ac9f61d2ad0cc390576e531bf7806ac3ce2f3575a532ec3794a1",
+      "size": 93752525,
+      "notes": [
+        {
+          "language": "en",
+          "text": "Test build: where Research comes from, in percent per card, with zaps and other catch bonuses as their own lines. Tap a picked card at the bottom to see it."
+        },
+        {
+          "language": "nl",
+          "text": "Testversie: waar Onderzoek vandaan komt, in procenten per kaart, met zaps en andere vangstbonussen als eigen regels. Tik een gekozen kaart onderaan aan om hem te zien."
+        }
+      ]
+    },
+    {
       "versionCode": 6,
       "versionName": "0.6.0",
       "saveVersion": 4,
