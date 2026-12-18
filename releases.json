@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "versionCode": 3,
+      "versionName": "0.5.0",
+      "saveVersion": 4,
+      "test": true,
+      "rollbackOf": 0,
+      "date": "2026-12-18",
+      "apk": "https://github.com/falkarion/whisker-lab-releases/releases/download/v3/WhiskerLab.apk",
+      "sha256": "f0ca0e9b09450dc3f825430e6c91e72e884f641530a3e448fb724431fe61e815",
+      "size": 93624129,
+      "notes": [
+        {
+          "language": "en",
+          "text": "Test build C: installs by itself, removes the old download."
+        },
+        {
+          "language": "nl",
+          "text": "Testversie C: installeert vanzelf en ruimt de oude download op."
+        }
+      ]
+    },
+    {
       "versionCode": 2,
       "versionName": "0.5.0",
       "saveVersion": 4,
