@@ -1,1 +1,25 @@
-{ "releases": [] }
+{
+  "releases": [
+    {
+      "versionCode": 2,
+      "versionName": "0.5.0",
+      "saveVersion": 4,
+      "test": true,
+      "rollbackOf": 0,
+      "date": "2026-12-18",
+      "apk": "https://github.com/falkarion/whisker-lab-releases/releases/download/v2/WhiskerLab.apk",
+      "sha256": "f307130e69b02e5595e1384b7f1a04e1a6ccf77493b8b07609c77fc7d5359dcb",
+      "size": 93621197,
+      "notes": [
+        {
+          "language": "en",
+          "text": "Test build B: checks that the game updates itself."
+        },
+        {
+          "language": "nl",
+          "text": "Testversie B: kijkt of het spel zichzelf bijwerkt."
+        }
+      ]
+    }
+  ]
+}
