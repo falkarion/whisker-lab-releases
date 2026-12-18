@@ -4,7 +4,7 @@
       "versionCode": 4,
       "versionName": "0.5.0",
       "saveVersion": 4,
-      "test": false,
+      "test": true,
       "rollbackOf": 2,
       "date": "2026-12-18",
       "apk": "https://github.com/falkarion/whisker-lab-releases/releases/download/v4/WhiskerLab.apk",
