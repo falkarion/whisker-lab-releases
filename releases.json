@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "versionCode": 6,
+      "versionName": "0.6.0",
+      "saveVersion": 4,
+      "test": false,
+      "rollbackOf": 0,
+      "date": "2026-12-18",
+      "apk": "https://github.com/falkarion/whisker-lab-releases/releases/download/v6/WhiskerLab.apk",
+      "sha256": "ef2d1b003afb8baa4886fc2c571fbd85bc2b55b7de3d748d057482011ad835e6",
+      "size": 80422474,
+      "notes": [
+        {
+          "language": "en",
+          "text": "The first release: the Thermodynamics and Electrics directions, a new app icon, and updates that install by themselves (Settings → Updates)."
+        },
+        {
+          "language": "nl",
+          "text": "De eerste release: de richtingen Thermodynamica en Elektriciteit, een nieuw app-icoon en updates die zichzelf installeren (Instellingen → Updates)."
+        }
+      ]
+    },
+    {
       "versionCode": 5,
       "versionName": "0.5.0",
       "saveVersion": 4,
