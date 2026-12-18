@@ -1,5 +1,7 @@
 # Whisker Lab
 
+<img src="icon.png" width="128" alt="Whisker Lab icon: an orange cat with brass lab goggles">
+
 An incremental roguelike for Android tablets and phones: a mad scientist sends cats into the yard behind the barn to
 catch mice for research.
 
