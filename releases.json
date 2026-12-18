@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "versionCode": 5,
+      "versionName": "0.5.0",
+      "saveVersion": 4,
+      "test": true,
+      "rollbackOf": 0,
+      "date": "2026-12-18",
+      "apk": "https://github.com/falkarion/whisker-lab-releases/releases/download/v5/WhiskerLab.apk",
+      "sha256": "927e4f4325d47d7fa4b1d3c9aec7640196bcd1f83131df6679c96226cb8870bb",
+      "size": 93629609,
+      "notes": [
+        {
+          "language": "en",
+          "text": "Test build: the new Updates page in Settings."
+        },
+        {
+          "language": "nl",
+          "text": "Testversie: de nieuwe pagina Updates in Instellingen."
+        }
+      ]
+    },
+    {
       "versionCode": 4,
       "versionName": "0.5.0",
       "saveVersion": 4,
